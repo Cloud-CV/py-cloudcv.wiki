@@ -36,7 +36,7 @@ Steps to write a simple application using CloudCV APIs.
 ```
 5. Start uploading images in the background using:
 ```python
-    pcv.start()
+    pcv.run()
 ```
 6. The APIs will upload the result in the background. It will wait for results in the background so that your main application thread is not stuck. When the results are available, they will automatically be retrieved from the server and the resultant text file/image file will be downloaded.
 __________________________________________
@@ -47,7 +47,7 @@ from pcloudcv import PCloudCV
 list = ['','','ImageStitch']
 path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
 pcv = PCloudCV(path_to_config_file, list)
-pcv.start()
+pcv.run()
 
 ```
 [1]: https://github.com/batra-mlp-lab/pcloudcv/wiki#functionalities "here"
