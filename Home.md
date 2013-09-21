@@ -5,7 +5,8 @@ https://github.com/batra-mlp-lab/pcloudcv/wiki/Tutorial
 
 Details about Config File:  
 https://github.com/batra-mlp-lab/pcloudcv/wiki/Config-File
-
+Functionalities:
+------------------
 Currently the python APIs support the following functionalities:
 <table>
 <tr>
