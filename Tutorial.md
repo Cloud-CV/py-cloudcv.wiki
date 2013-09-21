@@ -42,7 +42,7 @@ Steps to write a simple application using CloudCV APIs.
 __________________________________________
 Complete Code
 ---------------
-```
+```python
 from pcloudcv import PCloudCV
 list = ['','','ImageStitch']
 path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
