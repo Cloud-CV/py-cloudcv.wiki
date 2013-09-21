@@ -1,0 +1,1 @@
+To make it easier for you to run the APIs as a stand-alone application without having to define arguments again and again, we have created a config file based on JSON structure that we parse.
