@@ -1,1 +1,23 @@
-Welcome to the pcloudcv wiki!
+Welcome to the pcloudcv wiki.
+
+Instruction for downloading, setting up and running the python module:  
+https://github.com/batra-mlp-lab/pcloudcv/wiki/Tutorial
+
+Details about Config File:  
+https://github.com/batra-mlp-lab/pcloudcv/wiki/Config-File
+
+Currently the python APIs support the following functionalities:
+<table>
+<tr>
+<th> Functionality </th>
+<th> Executable Name </th>
+</tr>
+<tr>
+<td>Image Stitching </td>
+<td> ImageStitch </td>
+</tr>
+<tr>
+<td>Object Detection</td>
+<td>VOCRelease5</td>
+</tr>
+</table>
