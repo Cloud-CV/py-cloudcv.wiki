@@ -22,3 +22,8 @@ Currently the python APIs support the following functionalities:
 <td>VOCRelease5</td>
 </tr>
 </table>
+
+Screenshot
+-----------
+Screenshot runs the test.py from the terminal. test.py contains the code written in the sample:
+![Screenshot] (https://raw.github.com/batra-mlp-lab/pcloudcv/master/python_screenshot.gif)
