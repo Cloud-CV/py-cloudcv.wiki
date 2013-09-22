@@ -35,5 +35,5 @@ Screenshot runs the test.py from the terminal. test.py contains the code written
 
 Output
 ----------
-Output for the sample images:
+Output for the sample images:  
 ![Output](http://godel.ece.vt.edu/cloudcv/fileupload/media/pictures/result.jpg)
