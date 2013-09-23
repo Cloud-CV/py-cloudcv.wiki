@@ -22,3 +22,7 @@ Currently the python APIs support the following functionalities:
 <td>VOCRelease5</td>
 </tr>
 </table>
+
+To see the animated GIF of the API's in action  
+1. https://github.com/batra-mlp-lab/pcloudcv/wiki/Image-Stitching  
+2. https://github.com/batra-mlp-lab/pcloudcv/wiki/Object-Detection
