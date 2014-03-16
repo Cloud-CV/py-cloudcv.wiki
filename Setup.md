@@ -29,6 +29,9 @@ It is important to ensure that config file is well setup. You can look at the sa
 2. __exec:__
 This executable should contain the name of the executable you want to run
 
+3. __output:__
+This should contain the full path to the output directory. Please note that there shouldn't be a local: prefix before the output directory path. Also in-case the input is an input directory, the output path is not considered and the results are uploaded in their corresponding jobid folder.
+
 **Running Test Code**
 To run the test code, do the following from the terminal  
 ```
