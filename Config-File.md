@@ -9,7 +9,7 @@ Keep in mind the following things while creating your own config file:
 4. For *Image Stitching* warp can take the following values.  
 5. For *VOCRelease5*, models take comma seperated values in the following format
 * For Pascal categories: prefix the name with "PAS_", for example: PAS_aeroplane
-* For ImageNet categories: prefix the name with "ImNet_"
+* For ImageNet categories: prefix the name with "ImNet_"  
 However if you want to run all the models, just mention "all".   
 
 [1]: https://github.com/batra-mlp-lab/pcloudcv/blob/master/pcloudcv/config.json "here"
