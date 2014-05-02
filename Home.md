@@ -21,11 +21,20 @@ Currently the python APIs support the following functionalities:
 <td>Object Detection</td>
 <td>VOCRelease5</td>
 </tr>
+<tr>
+<td>Features</td>
+<td>features</td>
+</tr>
+<tr>
+<td>Classsification</td>
+<td>classify</td>
+</tr>
 </table>
 
 To see the animated GIF of the API's in action  
 1. [Image Stitching] [3]  
 2. [Object Detection] [4]  
+3. GIFs for other features coming soon.
 
 [1]: https://github.com/batra-mlp-lab/pcloudcv/wiki/Tutorial "Tutorial"
 [2]: https://github.com/batra-mlp-lab/pcloudcv/wiki/Config-File "Config File"
