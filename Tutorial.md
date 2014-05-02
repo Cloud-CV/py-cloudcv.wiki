@@ -1,18 +1,16 @@
 Installation
 --------------
-To start using PCloudCV is easy. You can download PCloudCV using:
-```
-sudo pip install pcloudcv
-```
+To start using PCloudCV is easy. You can download PCloudCV using:  
+https://github.com/batra-mlp-lab/pcloudcv/wiki/Setup  
 
-It will download all the dependencies itself. You need to make sure you have redis-server installed and running before you can use the python APIs.
+You need to make sure you have redis-server installed and running before you can use the python APIs.
 
 Please follow this link to install it:
 [http://redis.io/topics/quickstart](http://redis.io/topics/quickstart)
 
 Sample Application:
 --------------------  
-Steps to write a simple application using CloudCV APIs.
+Steps to write a simple application using CloudCV APIs can be seen in run.py
 
 1. Import PCloudCV class from pcloudcv module
     ```python
@@ -26,13 +24,14 @@ Steps to write a simple application using CloudCV APIs.
 ```python
     list = ['','','ImageStitch']
 ```
-3. Create a variable to store the full path to the config file. More information about config files [here] [2].
+3. Create a variable to store the full path to the config file. More information about config files [here] [2]. Also create a variable to mention whether you want to use APIs after logging in or not.
 ```python
     path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
+    login_required = true
 ```
 4. Create an object of the PCloudCV class
 ```python
-    pcv = PCloudCV(path_to_config_file, list)
+    pcv = PCloudCV(path_to_config_file, list, login_required)
 ```
 5. Start uploading images in the background using:
 ```python
@@ -46,7 +45,8 @@ Complete Code
 from pcloudcv import PCloudCV
 list = ['','','ImageStitch']
 path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
-pcv = PCloudCV(path_to_config_file, list)
+login_required = true
+pcv = PCloudCV(path_to_config_file, list, login_required)
 pcv.run()
 
 ```
