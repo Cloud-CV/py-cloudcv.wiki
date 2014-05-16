@@ -1,7 +1,7 @@
 **Cloning**
 ```
 git clone https://github.com/batra-mlp-lab/pcloudcv.git pcloudcv
-cd pcloudcv
+cd pcloudcv/pcloudcv
 git checkout development
 ```
 **Installing Dependencies**
