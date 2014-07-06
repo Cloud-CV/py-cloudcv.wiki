@@ -17,12 +17,12 @@ Steps to write a simple application using CloudCV APIs can be seen in run.py
         from pcloudcv import PCloudCV
     ```
 
-2. Start by creating a list containing three parameters:
-    1. Full Path to Input Folder where all the images are present, leave it blank if you want to use    path mentioned in config file.
-    2. Full Path to Output Folder where the results will be stored, leave it blank if you want to use path mentioned in config file.
-    3. Algorithm that needs to be run. More information about the valid names are [here] [1]
+2. Start by creating a dictionary containing three parameters:
+    1. Full Path to Input Folder where all the images are present, ignore it if you want to use    path mentioned in config file.
+    2. Full Path to Output Folder where the results will be stored, ignore it if you want to use path mentioned in config file.
+    3. Algorithm that needs to be run. More information about the valid names are [here] [1]. Ignore it if you want to use the name of the executable mentioned in the config file
 ```python
-    list = ['','','ImageStitch']
+    config_dict = {'input':'/path/to/input/folder','output':'/path/to/output/folder','exec':'executable_name'}
 ```
 3. Create a variable to store the full path to the config file. More information about config files [here] [2]. Also create a variable to mention whether you want to use APIs after logging in or not.
 ```python
@@ -31,7 +31,7 @@ Steps to write a simple application using CloudCV APIs can be seen in run.py
 ```
 4. Create an object of the PCloudCV class
 ```python
-    pcv = PCloudCV(path_to_config_file, list, login_required)
+    pcv = PCloudCV(path_to_config_file, config_dict, login_required)
 ```
 5. Start uploading images in the background using:
 ```python
@@ -43,10 +43,10 @@ Complete Code
 ---------------
 ```python
 from pcloudcv import PCloudCV
-list = ['','','ImageStitch']
+config_dict = {'input':'/path/to/input/folder','output':'/path/to/output/folder','exec':'executable_name'}
 path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
 login_required = true
-pcv = PCloudCV(path_to_config_file, list, login_required)
+pcv = PCloudCV(path_to_config_file, config_dict, login_required)
 pcv.run()
 
 ```
