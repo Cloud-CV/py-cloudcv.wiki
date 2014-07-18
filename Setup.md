@@ -13,6 +13,7 @@ sudo pip install -r requirements.txt
 
 1. Please ensure that redis-server is installed and running in background 
 2. Port _8000_ should be free
+3. The h5py in requirements.txt needs to have HDF5 installed before. On Ubuntu 12.04 it's called "libhdf5-serial-dev", otherwise it cannot find the path to "hdf5.h".  Using Synaptic seems best to have all the paths set properly.
 
 **Config File**  
 It is important to ensure that config file is well setup. You can look at the sample config.json and modify it to suit your needs  
