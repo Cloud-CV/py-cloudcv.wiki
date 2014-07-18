@@ -24,19 +24,23 @@ Steps to write a simple application using CloudCV APIs can be seen in run.py
 ```python
     config_dict = {'input':'local:/path/to/input/folder','output':'/path/to/output/folder','exec':'executable_name'}
 ```
+
 3. Create a variable to store the full path to the config file. More information about config files [here] [2]. Also create a variable to mention whether you want to use APIs after logging in or not.
 ```python
     path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
     login_required = True
 ```
+
 4. Create an object of the PCloudCV class
 ```python
     pcv = PCloudCV(path_to_config_file, config_dict, login_required)
 ```
+
 5. Start uploading images in the background using:
 ```python
     pcv.run()
 ```
+
 6. The APIs will upload the result in the background. It will wait for results in the background so that your main application thread is not stuck. When the results are available, they will automatically be retrieved from the server and the resultant text file/image file will be downloaded.
 __________________________________________
 Complete Code
