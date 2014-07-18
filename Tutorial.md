@@ -27,7 +27,7 @@ Steps to write a simple application using CloudCV APIs can be seen in run.py
 3. Create a variable to store the full path to the config file. More information about config files [here] [2]. Also create a variable to mention whether you want to use APIs after logging in or not.
 ```python
     path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
-    login_required = true
+    login_required = True
 ```
 4. Create an object of the PCloudCV class
 ```python
@@ -45,7 +45,7 @@ Complete Code
 from pcloudcv import PCloudCV
 config_dict = {'input':'/path/to/input/folder','output':'/path/to/output/folder','exec':'executable_name'}
 path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
-login_required = true
+login_required = True
 pcv = PCloudCV(path_to_config_file, config_dict, login_required)
 pcv.run()
 
