@@ -51,7 +51,7 @@ config_dict = {'input':'/path/to/input/folder','output':'/path/to/output/folder'
 path_to_config_file = '/home/dexter/projects/vt/pcloudcv/pcloudcv/config.json'
 login_required = True
 pcv = PCloudCV(path_to_config_file, config_dict, login_required)
-pcv.run()
+pcv.start()
 
 ```
 [1]: https://github.com/batra-mlp-lab/pcloudcv/wiki#functionalities "here"
