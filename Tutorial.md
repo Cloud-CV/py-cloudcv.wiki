@@ -38,7 +38,7 @@ Steps to write a simple application using CloudCV APIs can be seen in run.py
 
 5. Start uploading images in the background using:
      ```python
-        pcv.run()
+        pcv.start()
      ```
 
 6. The APIs will upload the result in the background. It will wait for results in the background so that your main application thread is not stuck. When the results are available, they will automatically be retrieved from the server and the resultant text file/image file will be downloaded.
