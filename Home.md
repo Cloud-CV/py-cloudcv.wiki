@@ -30,11 +30,12 @@ Currently the python APIs support the following functionalities:
 <td>classify</td>
 </tr>
 </table>
+**Getting Started**
+There are four Ipython Notebooks that are working correctly - Classification Visualization, Image Stitching, Feature Extraction, DB_Integration.
+ 
+Try these Ipython Notebooks to get an understanding of the functionalities that we are trying to provide and report bugs/ submit patches. 
 
-To see the animated GIF of the API's in action  
-1. [Image Stitching] [3]  
-2. [Object Detection] [4]  
-3. GIFs for other features coming soon.
+I am working on writing the documentation for this API and will update the repository very soon. 
 
 [1]: https://github.com/batra-mlp-lab/pcloudcv/wiki/Tutorial "Tutorial"
 [2]: https://github.com/batra-mlp-lab/pcloudcv/wiki/Config-File "Config File"
