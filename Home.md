@@ -31,7 +31,7 @@ Currently the python APIs support the following functionalities:
 </tr>
 </table>
 **Getting Started**
-There are four Ipython Notebooks that are working correctly - Classification Visualization, Image Stitching, Feature Extraction, DB_Integration.
+There are four Ipython Notebooks that are working correctly - Classification Visualization, Image Stitching, Feature Extraction, DB_Integration. Make sure to copy config.json.example to config.json. Then change the path to images are in your local or dropbox directory. 
  
 Try these Ipython Notebooks to get an understanding of the functionalities that we are trying to provide and report bugs/ submit patches. 
 
