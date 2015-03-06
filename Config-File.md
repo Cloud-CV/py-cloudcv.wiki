@@ -12,5 +12,5 @@ Keep in mind the following things while creating your own config file:
 * For ImageNet categories: prefix the name with "ImNet_"  
 However if you want to run all the models, just mention "all".   
 
-[1]: https://github.com/batra-mlp-lab/pcloudcv/blob/master/pcloudcv/config.json "here"
+[1]: https://github.com/batra-mlp-lab/pcloudcv/blob/master/pcloudcv/config.json.example "here"
 [2]: https://github.com/batra-mlp-lab/pcloudcv/wiki#functionalities "here"
