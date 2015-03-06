@@ -44,7 +44,7 @@ Mac OS X: Install XCode (usually bundled with the Mac OS X installation disks)
 
     On Mac: 
     ```
-    brew install libtiff libjpeg webp little-cms2'
+    brew install libtiff libjpeg webp little-cms2
 
     ```
 
